@@ -38,7 +38,7 @@ I am currently seeking remote internships, apprenticeships, and entry-level oppo
 
 | Project | Status |
 |---|---|
-| Cybersecurity Risk Assessment and Risk Register | In Progress |
+| [Cybersecurity Risk Assessment and Risk Register](./01-Cybersecurity-Risk-Assessment/) | Completed |
 | NIST CSF 2.0 Gap Assessment | Planned |
 | Third-Party Vendor Risk Assessment | Planned |
 | IT General Controls Audit | Planned |
